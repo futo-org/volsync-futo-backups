@@ -25,7 +25,7 @@ spec:
     spec:
       containers:
         - name: standalone
-          image: ghcr.io/futo-org/backups/standalone:v1.33.0@sha256:ec66072a8389a5b919e81321e5964647fd6abe35da5606f6bdfd3d7e75cc4a4f
+          image: ghcr.io/futo-org/backups/standalone:v1.35.0@sha256:a288f531e36d2235640fd06d17c802923d0239e7cfb2fbfbc48042ef1df99c08
           env:
             - name: YUCCA_DATABASE_URL
               valueFrom:
