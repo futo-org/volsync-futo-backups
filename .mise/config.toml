@@ -4,7 +4,7 @@ lockfile = true
 
 [tools]
 go = "1.27.4"
-golangci-lint = "2.15.0"
+golangci-lint = "2.16.0"
 zizmor = "1.33.1"
 "go:sigs.k8s.io/controller-tools/cmd/controller-gen" = "0.23.0"
 "go:sigs.k8s.io/controller-runtime/tools/setup-envtest" = "v0.25.3"
